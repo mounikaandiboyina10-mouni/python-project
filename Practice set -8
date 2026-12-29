@@ -1,0 +1,355 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyN7Kf6RlWeQQCP6E7zURdd2",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/mounikaandiboyina10-mouni/python-project/blob/main/Practice%20set%20-8\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.Write a program using functions to find the greatest of  three numbers."
+      ],
+      "metadata": {
+        "id": "X2FquSls7qum"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def greatest(a, b, c):\n",
+        "    return max(a, b, c)\n",
+        "\n",
+        "# Taking input\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "c = int(input(\"Enter third number: \"))\n",
+        "\n",
+        "# Function call\n",
+        "print(\"Greatest number is:\", greatest(a, b, c))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hms1Jr698I7e",
+        "outputId": "24155bc9-599d-4ac4-e0a9-69f24f59d3fe"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 70\n",
+            "Enter second number: 54\n",
+            "Enter third number: 89\n",
+            "Greatest number is: 89\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2.Write a python program to using function to convert celsius to Fahrenheit."
+      ],
+      "metadata": {
+        "id": "U10_P4d08b-U"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def convert(c):\n",
+        "    f = (c * 9/5) + 32\n",
+        "    print(\"Fahrenheit =\", f)\n",
+        "\n",
+        "c = float(input(\"Enter Celsius: \"))\n",
+        "convert(c)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vD1h3yvC9DSi",
+        "outputId": "1e00a004-a2d9-40ce-9bcd-c993b5770f72"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter Celsius: 34\n",
+            "Fahrenheit = 93.2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "3.How do you prevent a python print() function to print a new line at the end."
+      ],
+      "metadata": {
+        "id": "M8gfSVJw9PZk"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Hello\", end=\" \")\n",
+        "print(\"World\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "m9OkTeSl9npm",
+        "outputId": "67d0c4a5-7923-46b8-f781-932912c1fad3"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello World\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4.Write a recursive function to calculate a sum of first n natural numbers."
+      ],
+      "metadata": {
+        "id": "jj4SvfK39vEg"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def sum(n):\n",
+        "    if n == 0:\n",
+        "        return 0\n",
+        "    else:\n",
+        "        return n + sum(n-1)\n",
+        "\n",
+        "n = int(input(\"Enter a number: \"))\n",
+        "print(\"Sum =\", sum(n))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "52dy1c5N-LCo",
+        "outputId": "d8286d4c-7bbb-43a4-c9aa-b1449b49220c"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 9\n",
+            "Sum = 45\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "5.Write a python function to print first n lines of the following pattern :\n",
+        "\n",
+        "\n",
+        "***\n",
+        "**            -for n=3\n",
+        "*"
+      ],
+      "metadata": {
+        "id": "clqQ9KYV-Ud9"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def pattern(n):\n",
+        "    for i in range(n, 0, -1):\n",
+        "        print(\"*\" * i)\n",
+        "\n",
+        "n = int(input(\"Enter n: \"))\n",
+        "pattern(n)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yO6DLx4k-1li",
+        "outputId": "946d0c06-e16a-430c-8243-a9de9d051555"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter n: 3\n",
+            "***\n",
+            "**\n",
+            "*\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "6.Write a python function which converts inches to cms."
+      ],
+      "metadata": {
+        "id": "by_yhVFk_F2N"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def convert(inches):\n",
+        "    cms = inches * 2.54\n",
+        "    print(\"Centimeters =\", cms)\n",
+        "\n",
+        "n = float(input(\"Enter inches: \"))\n",
+        "convert(n)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "y6lz0Tf1_VJg",
+        "outputId": "21cc17eb-63f4-4fa5-abcd-b4d989ef3bde"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter inches: 4\n",
+            "Centimeters = 10.16\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "7.Write a python function to remove a given word from a list ad strip it at the same time."
+      ],
+      "metadata": {
+        "id": "KVwH3oBX_cZn"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def remove_word(words, word):\n",
+        "    for item in words:\n",
+        "        words.remove(word)\n",
+        "        return [i.strip() for i in words]\n",
+        "\n",
+        "words = [\"Hello\", \" World \", \"Python\"]\n",
+        "word = \"Hello\"\n",
+        "\n",
+        "print(remove_word(words, word))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aaP81EfG_ebl",
+        "outputId": "174e64eb-1a81-409a-c1db-47509ee38822"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['World', 'Python']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "8.Write a python function to print multiplication table of a given number."
+      ],
+      "metadata": {
+        "id": "OHyWeblEARRX"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def table(n):\n",
+        "    for i in range(1, 11):\n",
+        "        print(n, \"x\", i, \"=\", n*i)\n",
+        "\n",
+        "num = int(input(\"Enter a number: \"))\n",
+        "table(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fv3LUC34AgSp",
+        "outputId": "e574d69a-b96e-4795-deff-5c67bfba7bdc"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 12\n",
+            "12 x 1 = 12\n",
+            "12 x 2 = 24\n",
+            "12 x 3 = 36\n",
+            "12 x 4 = 48\n",
+            "12 x 5 = 60\n",
+            "12 x 6 = 72\n",
+            "12 x 7 = 84\n",
+            "12 x 8 = 96\n",
+            "12 x 9 = 108\n",
+            "12 x 10 = 120\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
